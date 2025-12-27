@@ -1,0 +1,69 @@
+name: bariq_mobile
+description: "Bariq - Buy Now, Pay Later Customer App"
+publish_to: 'none'
+
+version: 1.0.6+7
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  shimmer: ^3.0.0
+  lottie: ^2.7.0
+  qr_flutter: ^4.1.0
+  google_fonts: ^6.1.0
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Networking
+  dio: ^5.4.0
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # Storage
+  flutter_secure_storage: ^9.0.0
+  shared_preferences: ^2.2.2
+
+  # Authentication
+  local_auth: ^2.1.8
+
+  # Connectivity
+  connectivity_plus: ^5.0.2
+
+  # Utilities
+  intl: ^0.19.0
+  url_launcher: ^6.2.2
+  package_info_plus: ^5.0.1
+  screen_brightness: ^0.2.2+1
+
+  # Localization
+  easy_localization: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  riverpod_generator: ^2.3.9
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+
+  # Assets will be added when available
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+  #   - assets/animations/
+  #   - assets/translations/
